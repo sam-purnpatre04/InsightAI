@@ -8,7 +8,6 @@ function Upload({ setData }) {
   const [loading, setLoading] = useState(false);
 
   const handleUpload = async () => {
-
     if (!file) {
       alert("Please select a CSV file.");
       return;
